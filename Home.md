@@ -1,1 +1,1 @@
-Welcome to the Instagram-Clone-Group-project-week-20 wiki!
+[MVP Feature List!](https://github.com/Mikhail-Kashin/Instagram-Clone-Group-project-week-20/wiki/MVP-Feature-List)
