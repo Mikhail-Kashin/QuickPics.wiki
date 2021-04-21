@@ -35,3 +35,8 @@
      * While on the home page:
         * I'll have access to my feed, profile button, and the most recent posts by who I follow.
            * So that I can easily access my feed and interact with the posts.
+
+# Profile Page
+ * As a logged in user, I will have access to my profile page.
+    * While on the profile page:
+       * Users will be able to the User's profile picture, number of followers, number of following, and posts by the user.
