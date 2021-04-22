@@ -35,8 +35,11 @@
      * While on the home page:
         * I'll have access to my feed, profile button, and the most recent posts by who I follow.
            * So that I can easily access my feed and interact with the posts.
+        * I'll be able to click on an upload button to upload an image or video.
+        * I'll have access to a search bar where I can look up other users and tags (eventually).
+        * I'll have access to a heart icon which will take me to my notifications.
 
-# Profile Page
+# Profile Page/User's Profile Page
  * As a logged in user, I will have access to my profile page.
     * While on the profile page:
        * Users will be able to the User's profile picture, number of followers, number of following, and posts by the user.
