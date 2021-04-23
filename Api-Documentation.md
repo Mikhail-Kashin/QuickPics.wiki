@@ -5,3 +5,12 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Comments
 * Logged in users should be able to post, edit, delete comments on posts.
 * ```POST /api/post/:id/comment```
+* ```DELETE /api/post/:id/comment/:id```
+* ```PATCH /api/post/:id/comment/:id```
+
+***
+## Likes
+* Logged in users should be able to like and unlike all posts.
+* ```POST /api/post/:id/like```
+* ```DELETE /api/post/:id/like/:id```
+
