@@ -14,3 +14,10 @@ This web app uses the following API routes to dynamically update the page to cre
 * ```POST /api/post/:id/like```
 * ```DELETE /api/post/:id/like/:id```
 
+***
+## Follow
+* Logged in users should be able to follow and unfollow other users.
+* ```POST /api/follow```
+* ```DELETE /api/follow/:id```
+
+
