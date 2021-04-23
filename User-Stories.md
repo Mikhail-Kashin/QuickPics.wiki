@@ -47,7 +47,10 @@
        * Users will be able to see the User's profile picture, number of followers, number of following, a button to follow the user, if 
          already following the button will show following, and the posts by that user displayed below in a 3 column setup.
 
-# Comments/Likes
+# Comments
  * As a logged in user I will be able to comments on posts, and comments on other comments.
- * As a logged in user I will be able to like posts (mine and others) as well as comments.
+
+# Likes
+ * As a logged in user I will be able to like posts (mine and others).
+
  
