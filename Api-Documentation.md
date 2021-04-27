@@ -20,4 +20,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * ```POST /api/follow```
 * ```DELETE /api/follow/:id```
 
-
+***
+## Uploading Images
+* Logged in users should be able to post an image and then be redirected to the /home route.
+* ```POST /api/upload/image```
