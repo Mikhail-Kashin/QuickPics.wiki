@@ -6,10 +6,10 @@
 ### 2. Likes
   * Ability for Users to like pictures, posts and comments.
 
-### 3. Commenting on images
-  * Ability for Users to add, edit, and delete comments on posts and images.
+### 3. User Profile Page
+  * Ability for Users to look at other user's profiles including their posts, followers and following.
 
-### 4. Following & Photo feed
+### 4. Following 
   * Ability for Users to follow other users.
 
 ### 5. Photo Feed
